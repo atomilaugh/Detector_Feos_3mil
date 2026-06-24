@@ -24,38 +24,28 @@ Gradio: Framework rápido para la creación de interfaces web de scripts de Pyth
 
 📦 Requisitos e Instalación
 
-Para replicar y ejecutar este proyecto de forma local en tu computadora, sigue estos pasos estructurados desde tu terminal:
+Para ejecutar el proyecto localmente sigue estos pasos desde la terminal (Windows):
 
-1. Clonar el repositorio y acceder
+1. Crear y activar entorno virtual
 
-git clone [https://github.com/atomilaugh/Detector_Feos_3000.git](https://github.com/atomilaugh/Detector_Feos_3000.git)
-cd Detector_Feos
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1    # PowerShell
+# o .venv\Scripts\activate.bat   # CMD
+```
 
+2. Instalar dependencias
 
-2. Configurar el Entorno Virtual
+```powershell
+pip install -r requirements.txt
+```
 
-Crea un entorno virtual limpio aislado de las librerías globales del sistema para evitar conflictos:
+3. Ejecutar la aplicación
 
-python -m venv .venv --without-pip
-.venv\Scripts\activate
-
-
-3. Instalar dependencias esenciales
-
-Inyecta el gestor de paquetes de forma manual e instala las dependencias utilizando los binarios optimizados para Windows:
-
-# Descargar e instalar pip de forma segura
-Invoke-WebRequest -Uri "[https://bootstrap.pypa.io/get-pip.py](https://bootstrap.pypa.io/get-pip.py)" -OutFile "get-pip.py"
-python get-pip.py
-
-# Instalar librerías requeridas
-pip install numpy --prefer-binary
-pip install opencv-python-headless --prefer-binary
-pip install gradio --prefer-binary
-
+```powershell
+python app.py
+```
 
 🎮 Modo de Uso
 
-Una vez que tengas el entorno activo y las librerías instaladas, arranca la aplicación con el siguiente comando:
-
-python app.py
+Abre el enlace local que muestra Gradio en el navegador y permite el acceso a la cámara cuando el navegador lo solicite.
